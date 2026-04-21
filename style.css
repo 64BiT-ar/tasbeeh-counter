@@ -1,0 +1,53 @@
+*{
+    margin: 0;
+    padding: 10px;
+    box-sizing: border-box;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.title{
+    display: flex;
+    justify-items: center;
+    justify-content: center;
+    font-size: 48px;
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.tasbeeh-time{
+    border: 8px solid rgba(69, 191, 218, 0.685);
+    border-radius: 20px;
+    width: 70%;
+    font-size: 8em;
+    filter: drop-shadow(1px 1px 6px rgb(179, 232, 7));
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 300px;
+}
+
+.btn-container{
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+}
+
+.btn{
+    font-size: 24px;
+    padding: 10px;
+    margin: 8px;
+    background-color: rgb(146, 250, 216);
+    border-radius: 20px;
+    cursor: pointer;
+    transition:  background-color 0.25s;
+}
+
+.btn:hover{
+    background-color: rgb(36, 250, 178);
+}
